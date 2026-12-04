@@ -9,11 +9,12 @@ COD_RIO_CLARO = 3543907
 URL_LOCALIDADE = "https://servicodados.ibge.gov.br/api/v1/localidades/municipios/%d"
 URL_SIDRA = "https://apisidra.ibge.gov.br/values/%s"
 
-# Consultas prontas. ATENÇÃO: os códigos de tabela e de variável abaixo ainda NÃO foram
-# conferidos contra a API real; se o IBGE devolver erro ou só o cabeçalho, o programa
-# não grava nada e mostra a mensagem, e o caminho deve ser corrigido.
+# Consultas prontas. Tabela 5457 (PAM, lavouras): variáveis conferidas nos metadados do
+# IBGE em 04/12/2026 (8331 área plantada, 216 área colhida, 214 quantidade produzida,
+# 112 rendimento médio, 215 valor da produção). A população (tabela 6579) funcionou em
+# download real. Se o IBGE devolver erro ou só o cabeçalho, nada é gravado.
 PRESETS = {
-    "pam_rio_claro": "t/5457/n6/%d/v/109,216,214,215/p/all/c782/all" % COD_RIO_CLARO,
+    "pam_rio_claro": "t/5457/n6/%d/v/8331,216,214,112,215/p/all/c782/all" % COD_RIO_CLARO,
     "populacao_rio_claro": "t/6579/n6/%d/v/9324/p/all" % COD_RIO_CLARO,
 }
 
